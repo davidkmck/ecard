@@ -51,23 +51,23 @@ const STARS = [
       "sunk cost kept us rooted as we laughed at our grand plan."
     ]
   },
-  {
+{
     id: 6,
-    title: "Seine Bridge-Kiss Miss",
+    title: "Seine Bridge-Kiss Moment",
     lines: [
-      "Going under a bridge on the Seine for a kiss,",
-      "I turned with high hopes for a romantic bliss—",
-      "elbow clipped your nose, and the point slipped away,",
-      "a prime \"romance points\" miss on a memorable day."
+      "Going under a bridge on the Seine chasing bliss,",
+      "I leaned in with high hopes for a romantic kiss—",
+      "something went sideways, and years later it still goes",
+      "as an evergreen story that keeps on its toes."
     ]
   },
-  {
+{
     id: 7,
     title: "Museums, Monuments & Getting Lost",
     lines: [
-      "Through museums, monuments, and sites we roam,",
-      "reading plaques in history halls, staring long where paintings glow.",
-      "We snap a few photos, drift off on our own, then we meet—",
+      "Through museums, monuments, and old sites we go,",
+      "past gilded frames along a quiet hall.",
+      "We drift off on our own for a while, then we meet—",
       "getting lost and found together along every street."
     ]
   },
