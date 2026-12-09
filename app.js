@@ -101,14 +101,14 @@ const STARS = [
       "any hotel, any town, pure fun waiting there."
     ]
   },
-  {
+{
     id: 11,
     title: "Sara's Virtues — Mind, Wit & Spotlight",
     lines: [
       "Sharp mind, quick wit, a spark that lights the room,",
       "cutting straight through noise and chasing away gloom.",
-      "I'm always the one who remembers to bring the tribute due—",
-      "because twenty years in, Sara, the spotlight belongs to you."
+      "Twenty years in, the spotlight rightly lands on you—",
+      "celebrating Sara, and everything you bring to what we do."
     ]
   },
   {
