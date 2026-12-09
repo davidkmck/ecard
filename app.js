@@ -336,6 +336,14 @@ prevBtn.addEventListener("click", () => {
 });
 
 nextBtn.addEventListener("click", () => {
+  const currentIsUnlocked = previewMode || activeIndex < unlockedCount;
+
+  // If viewing a locked star (like Star 1 on initial load), unlock it first
+  if (!currentIsUnlocked && activeIndex === unlockedCount) {
+    handleStarClick(activeIndex);
+    return;
+  }
+
   if (activeIndex < STARS.length - 1) {
     handleStarClick(activeIndex + 1);
   }
