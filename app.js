@@ -1,4 +1,4 @@
-const STORAGE_KEY = "sara_20_heart_unlocked_v1";
+const STORAGE_KEY = "sara_20_heart_unlocked_v2";
 
 const STARS = [
   {
@@ -61,7 +61,7 @@ const STARS = [
       "a prime \"romance points\" miss on a memorable day."
     ]
   },
-{
+  {
     id: 7,
     title: "Museums, Monuments & Getting Lost",
     lines: [
@@ -101,7 +101,7 @@ const STARS = [
       "any hotel, any town, pure fun waiting there."
     ]
   },
-{
+  {
     id: 11,
     title: "Sara's Virtues — Mind, Wit & Spotlight",
     lines: [
@@ -197,8 +197,8 @@ const STARS = [
     lines: [
       "Twenty stars lit up inside a single beating heart,",
       "from first online friction to this brand-new start.",
-      "Happy twentieth anniversary, Sara, love of my life—",
-      "here's to you, my favorite person, my partner, and my wife."
+      "Happy twentieth anniversary, Sara, my love and beauty—",
+      "here's to you from your Beast, my partner, wife, and duty."
     ]
   }
 ];
@@ -308,7 +308,7 @@ function render() {
   if (previewMode) {
     hintText.textContent = "Preview Mode active: tap any star 1–20 for your trial reading.";
   } else if (unlockedCount === STARS.length) {
-    hintText.textContent = "All 20 stars in Sara's heart are lit up!";
+    hintText.textContent = "All 20 stars in the heart are lit up!";
   } else {
     hintText.textContent = `Next star to light: Star ${unlockedCount + 1}.`;
   }
