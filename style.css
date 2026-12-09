@@ -1,13 +1,14 @@
 :root {
-  --bg: #0d0e14;
-  --surface: #151824;
-  --surface-2: #1d2132;
-  --text: #f3f4f8;
-  --muted: #9aa2bc;
-  --accent: #ff5d8f;
-  --accent-soft: rgba(255, 93, 143, 0.2);
-  --gold: #ffd166;
-  --border: rgba(255, 255, 255, 0.1);
+  --bg: #160d14;
+  --surface: #231420;
+  --surface-2: #2f1b2b;
+  --text: #fbf4f6;
+  --muted: #cbb6c2;
+  --rose: #f4729b;
+  --rose-deep: #c94a74;
+  --rose-soft: rgba(244, 114, 155, 0.2);
+  --gold: #f3cf8b;
+  --border: rgba(243, 207, 139, 0.2);
 }
 
 * {
@@ -17,7 +18,10 @@
 body {
   margin: 0;
   min-height: 100dvh;
-  background: radial-gradient(circle at top, #181c2e 0%, var(--bg) 65%);
+  background:
+    radial-gradient(circle at 20% 0%, rgba(244, 114, 155, 0.16), transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(243, 207, 139, 0.12), transparent 40%),
+    linear-gradient(180deg, #1d101a 0%, var(--bg) 70%);
   color: var(--text);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
@@ -25,10 +29,10 @@ body {
 .app-shell {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 22px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 22px;
 }
 
 .top-bar {
@@ -36,22 +40,30 @@ body {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
-  padding-bottom: 12px;
+  gap: 14px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--border);
 }
 
 .eyebrow {
   margin: 0 0 4px;
   font-size: 0.78rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--gold);
 }
 
+h1,
+.stanza-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
 h1 {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.65rem;
+  color: var(--text);
 }
 
 .controls {
@@ -72,19 +84,19 @@ h1 {
 
 .btn {
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 12px;
   padding: 8px 14px;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
   color: var(--text);
   background: var(--surface-2);
-  transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .btn:hover:not(:disabled) {
   transform: translateY(-1px);
-  border-color: rgba(255, 255, 255, 0.28);
+  border-color: var(--gold);
 }
 
 .btn:disabled {
@@ -93,13 +105,14 @@ h1 {
 }
 
 .btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  border-color: var(--rose);
   color: #fff;
+  box-shadow: 0 4px 16px rgba(244, 114, 155, 0.25);
 }
 
 .btn-ghost {
-  background: transparent;
+  background: rgba(35, 20, 32, 0.65);
 }
 
 .stage {
@@ -115,11 +128,16 @@ h1 {
   }
 }
 
-.heart-panel {
-  background: var(--surface);
+.heart-panel,
+.reader-panel {
+  background: linear-gradient(180deg, rgba(47, 27, 43, 0.72), var(--surface));
   border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 20px;
+  border-radius: 24px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+.heart-panel {
+  padding: 22px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -139,7 +157,7 @@ h1 {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(243, 207, 139, 0.28);
   background: var(--surface-2);
   color: var(--muted);
   font-weight: 700;
@@ -147,69 +165,70 @@ h1 {
   display: grid;
   place-items: center;
   cursor: pointer;
-  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .star-node.unlocked {
-  background: var(--accent-soft);
-  border-color: var(--accent);
+  background: var(--rose-soft);
+  border-color: var(--rose);
   color: #fff;
-  box-shadow: 0 0 14px rgba(255, 93, 143, 0.35);
+  box-shadow: 0 0 15px rgba(244, 114, 155, 0.35);
 }
 
 .star-node.next-up {
   border-color: var(--gold);
   color: var(--gold);
-  box-shadow: 0 0 14px rgba(255, 209, 102, 0.35);
+  box-shadow: 0 0 15px rgba(243, 207, 139, 0.38);
 }
 
 .star-node.active {
   transform: translate(-50%, -50%) scale(1.18);
-  background: var(--accent);
-  border-color: #fff;
+  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
+  border-color: var(--gold);
   color: #fff;
-  box-shadow: 0 0 20px rgba(255, 93, 143, 0.75);
+  box-shadow: 0 0 22px rgba(244, 114, 155, 0.72);
   z-index: 3;
 }
 
 .hint-text {
   margin: 0;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--muted);
   text-align: center;
 }
 
 .reader-panel {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 24px;
+  padding: 26px;
 }
 
 .stanza-meta {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 8px;
 }
 
 .stanza-title {
   margin: 0 0 16px;
-  font-size: 1.35rem;
+  font-size: 1.45rem;
+  color: var(--text);
 }
 
 .stanza-lines {
   margin: 0 0 24px;
-  padding: 16px 18px;
-  border-left: 3px solid var(--accent);
-  background: rgba(255, 255, 255, 0.02);
-  border-radius: 0 12px 12px 0;
-  line-height: 1.7;
-  font-size: 1.05rem;
+  padding: 18px 20px;
+  border-left: 3px solid var(--gold);
+  background: rgba(244, 114, 155, 0.06);
+  border-radius: 0 14px 14px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.78;
+  font-size: 1.08rem;
   white-space: pre-line;
+  color: var(--text);
 }
 
 .stanza-nav {
