@@ -21,14 +21,14 @@ const STARS = [
       "and turn a rough beginning into something we'd reclaim."
     ]
   },
-  {
+{
     id: 3,
-    title: "Courting",
+    title: "Blockbuster, Car Music & The Escape",
     lines: [
-      "Months of secret dates, kept quiet and tight,",
-      "slipping out together under cover of the night.",
-      "Every hidden hour made the chemistry grow,",
-      "two people learning things nobody else could know."
+      "Blockbuster movies, pizza in bed, and music turned up in the car,",
+      "leading up to big life-changing choices that brought us this far.",
+      "We took the hard, perilous way—your own escape out the door—",
+      "choosing a path together that brought us ever after and more."
     ]
   },
   {
