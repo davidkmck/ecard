@@ -71,14 +71,14 @@ const STARS = [
       "getting lost and found together along every street."
     ]
   },
-  {
+{
     id: 8,
-    title: "Games & Puzzles",
+    title: "Games, Puzzles & Late-Night Sparks",
     lines: [
-      "Games, puzzles, weed, and alcohol keep our minds sharp... or not,",
-      "from chess, Scrabble, and Sequence to Catan on the spot.",
-      "Jigsaws and brain-teasers mixed with a good laugh on the side,",
-      "sharing mentally rich fun together, on a twenty-year ride."
+      "Games, puzzles, the herb, and the halalcohol keep our minds sharp... or not,",
+      "with chess, Scrabble, and Sequence right there on the spot.",
+      "Add some pontificating and dancing as the evening rolls along—",
+      "sharing spirited nights together, twenty years going strong."
     ]
   },
   {
