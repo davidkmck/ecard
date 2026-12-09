@@ -111,14 +111,14 @@ const STARS = [
       "celebrating Sara, and everything you bring to what we do."
     ]
   },
-  {
+{
     id: 12,
     title: "Narrator & The Machine",
     lines: [
-      "Yes, an AI helped wire the code and polish a couple of turns,",
-      "but trust me, most of this was me fighting—and often failing—where it burns",
-      "to project my own voice and style against the \"machine\" in the way—",
-      "because the real tribute here is mine to give you today."
+      "Multiple LLMs helped wire the code and draft the poem along the way,",
+      "through dozens of rough revisions leading up to this day.",
+      "If I had to do it again, I'd write it all by hand—",
+      "and next year at twenty-one, every line is on my own command."
     ]
   },
   {
