@@ -61,22 +61,22 @@ const STARS = [
       "a prime \"romance points\" miss on a memorable day."
     ]
   },
-  {
+{
     id: 7,
     title: "Museums, Monuments & Getting Lost",
     lines: [
       "Through museums, monuments, and sites we roam,",
       "reading plaques in history halls, staring long where paintings glow.",
-      "We snap a few photos, drift off on our own, then converge—",
-      "getting lost and found together as our twenty-year marriage surges."
+      "We snap a few photos, drift off on our own, then we meet—",
+      "getting lost and found together along every street."
     ]
   },
   {
     id: 8,
     title: "Games & Puzzles",
     lines: [
-      "Games and puzzles keep our minds sharp and our evenings bright,",
-      "from chess, Scrabble, and Sequence to Catan into the night.",
+      "Games, puzzles, weed, and alcohol keep our minds sharp... or not,",
+      "from chess, Scrabble, and Sequence to Catan on the spot.",
       "Jigsaws and brain-teasers mixed with a good laugh on the side,",
       "sharing mentally rich fun together, on a twenty-year ride."
     ]
@@ -85,9 +85,9 @@ const STARS = [
     id: 9,
     title: "Three-Province Drives & Podcasts",
     lines: [
-      "Driving across three provinces each way, back and forth through the year,",
-      "endless podcasts queued up—politics, news, commentary—keeping the highway clear.",
-      "Scientists, writers, big ideas, plus music and real talk on the way—",
+      "Driving across three provinces, back and forth through the year,",
+      "big ideas, political commentary, and educational podcasts keep the highway clear.",
+      "Scientists, writers, deep dives, plus music and real talk on the way—",
       "turning long, marathon road trips into favorite parts of the day."
     ]
   },
