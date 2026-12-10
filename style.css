@@ -6,7 +6,7 @@
   --muted: #cbb6c2;
   --rose: #f4729b;
   --rose-deep: #c94a74;
-  --rose-soft: rgba(244, 114, 155, 0.2);
+  --rose-soft: rgba(244, 114, 155, 0.28);
   --gold: #f3cf8b;
   --border: rgba(243, 207, 139, 0.2);
 }
@@ -154,39 +154,52 @@ h1 {
 .star-node {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  border: 1px solid rgba(243, 207, 139, 0.28);
+  width: 50px;
+  height: 50px;
+  padding: 6px 0 0;
+  border: none;
+  border-radius: 0;
   background: var(--surface-2);
   color: var(--muted);
   font-weight: 700;
-  font-size: 0.85rem;
+  font-size: 0.76rem;
+  line-height: 1;
   display: grid;
   place-items: center;
   cursor: pointer;
-  transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+  filter: drop-shadow(0 0 4px rgba(243, 207, 139, 0.25));
+  transition: transform 0.16s ease, filter 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 
 .star-node.unlocked {
-  background: var(--rose-soft);
-  border-color: var(--rose);
+  background: linear-gradient(160deg, #f78fb0, var(--rose-deep));
   color: #fff;
-  box-shadow: 0 0 15px rgba(244, 114, 155, 0.35);
+  filter: drop-shadow(0 0 8px rgba(244, 114, 155, 0.55));
 }
 
 .star-node.next-up {
-  border-color: var(--gold);
-  color: var(--gold);
-  box-shadow: 0 0 15px rgba(243, 207, 139, 0.38);
+  background: linear-gradient(160deg, #fae2ad, #d8a34a);
+  color: #231420;
+  filter: drop-shadow(0 0 10px rgba(243, 207, 139, 0.75));
 }
 
 .star-node.active {
   transform: translate(-50%, -50%) scale(1.18);
-  background: linear-gradient(135deg, var(--rose), var(--rose-deep));
-  border-color: var(--gold);
+  background: linear-gradient(145deg, #fff1c2, var(--rose) 45%, var(--rose-deep));
   color: #fff;
-  box-shadow: 0 0 22px rgba(244, 114, 155, 0.72);
+  filter: drop-shadow(0 0 14px rgba(244, 114, 155, 0.9));
   z-index: 3;
 }
 
