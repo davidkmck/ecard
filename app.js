@@ -222,6 +222,7 @@ let activeIndex = Math.max(0, Math.min(STARS.length - 1, unlockedCount > 0 ? unl
 let previewMode = false;
 
 const heartField = document.getElementById("heart-field");
+const heartPanel = document.querySelector(".heart-panel");
 const progressBadge = document.getElementById("progress-badge");
 const previewToggle = document.getElementById("preview-toggle");
 const resetBtn = document.getElementById("reset-btn");
@@ -232,6 +233,27 @@ const stanzaTitle = document.getElementById("stanza-title");
 const stanzaLines = document.getElementById("stanza-lines");
 const prevBtn = document.getElementById("prev-btn");
 const nextBtn = document.getElementById("next-btn");
+
+function mountDaylilyEmeraldMotif() {
+  if (!heartPanel || !heartField || document.querySelector(".motif-strip")) return;
+  const strip = document.createElement("div");
+  strip.className = "motif-strip";
+  strip.innerHTML = `
+    <svg class="motif-emblem" viewBox="0 0 68 44" aria-hidden="true">
+      <polygon points="14,7 23,19 14,35 5,19" fill="#3ca37c" stroke="#9be5c7" stroke-width="1.5" />
+      <path d="M45 24 C39 14, 38 7, 45 4 C52 7, 51 14, 45 24 Z" fill="#f2a33c" />
+      <path d="M45 24 C34 19, 29 13, 33 8 C39 9, 43 15, 45 24 Z" fill="#e56b58" />
+      <path d="M45 24 C56 19, 61 13, 57 8 C51 9, 47 15, 45 24 Z" fill="#e56b58" />
+      <path d="M45 24 C36 27, 32 33, 37 37 C42 35, 44 30, 45 24 Z" fill="#f6bd59" />
+      <path d="M45 24 C54 27, 58 33, 53 37 C48 35, 46 30, 45 24 Z" fill="#f6bd59" />
+      <circle cx="45" cy="23" r="2.6" fill="#fff1bd" />
+    </svg>
+    <span>Daylilies &amp; Emeralds</span>
+  `;
+  heartPanel.insertBefore(strip, heartField);
+}
+
+mountDaylilyEmeraldMotif();
 
 const starButtons = STARS.map((star, idx) => {
   const btn = document.createElement("button");
@@ -256,7 +278,7 @@ function canAccess(idx) {
 
 function handleStarClick(idx) {
   if (!canAccess(idx)) {
-    hintText.textContent = `Unlock the next star in sequence (or turn on Preview Mode for trial reading).`;
+    hintText.textContent = "Unlock the next star in sequence (or turn on Preview Mode for trial reading).";
     return;
   }
   if (!previewMode && idx === unlockedCount) {
@@ -309,7 +331,7 @@ function render() {
   } else if (unlockedCount === STARS.length) {
     hintText.textContent = "All twenty stars in the heart are glowing.";
   } else {
-    hintText.textContent = "Tap the glowing gold star next in line to reveal the next stanza.";
+    hintText.textContent = "Tap the glowing emerald star next in line to reveal the next stanza.";
   }
 }
 
