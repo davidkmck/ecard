@@ -21,7 +21,7 @@ const STARS = [
       "and turn a rough beginning into something we'd reclaim."
     ]
   },
-{
+  {
     id: 3,
     title: "Blockbuster, Car Music & The Escape",
     lines: [
@@ -51,7 +51,7 @@ const STARS = [
       "sunk cost kept us rooted as we laughed at our grand plan."
     ]
   },
-{
+  {
     id: 6,
     title: "Seine Bridge-Kiss Moment",
     lines: [
@@ -61,7 +61,7 @@ const STARS = [
       "as an evergreen story that keeps on its toes."
     ]
   },
-{
+  {
     id: 7,
     title: "Museums, Monuments & Getting Lost",
     lines: [
@@ -71,7 +71,7 @@ const STARS = [
       "getting lost and found together along every street."
     ]
   },
-{
+  {
     id: 8,
     title: "Games, Puzzles & Late-Night Sparks",
     lines: [
@@ -111,7 +111,7 @@ const STARS = [
       "celebrating Sara, and everything you bring to what we do."
     ]
   },
-{
+  {
     id: 12,
     title: "Narrator & The Machine",
     lines: [
@@ -237,8 +237,7 @@ const starButtons = STARS.map((star, idx) => {
   const btn = document.createElement("button");
   btn.type = "button";
   btn.className = "star-node";
-  btn.textContent = String(star.id);
-  btn.setAttribute("aria-label", `Star ${star.id}: ${star.title}`);
+  btn.setAttribute("aria-label", `Memory ${star.id}: ${star.title}`);
   const { leftPct, topPct } = getHeartPoint(idx, STARS.length);
   btn.style.left = `${leftPct}%`;
   btn.style.top = `${topPct}%`;
@@ -257,7 +256,7 @@ function canAccess(idx) {
 
 function handleStarClick(idx) {
   if (!canAccess(idx)) {
-    hintText.textContent = `Unlock Star ${unlockedCount + 1} next (or turn on Preview Mode for trial reading).`;
+    hintText.textContent = `Unlock the next star in sequence (or turn on Preview Mode for trial reading).`;
     return;
   }
   if (!previewMode && idx === unlockedCount) {
@@ -295,22 +294,22 @@ function render() {
     stanzaLines.textContent = star.lines.join("\n");
   } else {
     stanzaStatus.textContent = "Locked";
-    stanzaTitle.textContent = `Star ${star.id} Locked`;
+    stanzaTitle.textContent = "Locked Memory";
     stanzaLines.textContent =
       activeIndex === unlockedCount
-        ? "Tap this star in the heart or click Next Star to reveal it."
-        : `Unlock stars sequentially up to Star ${activeIndex + 1}, or enable Preview Mode.`;
+        ? "Tap this star in the heart or select Next Star to reveal it."
+        : "Follow the heart in sequence, or enable Preview Mode to browse freely.";
   }
 
   prevBtn.disabled = activeIndex === 0;
   nextBtn.disabled = activeIndex === STARS.length - 1;
 
   if (previewMode) {
-    hintText.textContent = "Preview Mode active: tap any star 1–20 for your trial reading.";
+    hintText.textContent = "Preview Mode active: tap any star in the heart for trial reading.";
   } else if (unlockedCount === STARS.length) {
-    hintText.textContent = "All 20 stars in the heart are lit up!";
+    hintText.textContent = "All twenty stars in the heart are glowing.";
   } else {
-    hintText.textContent = `Next star to light: Star ${unlockedCount + 1}.`;
+    hintText.textContent = "Tap the glowing gold star next in line to reveal the next stanza.";
   }
 }
 
@@ -338,7 +337,6 @@ prevBtn.addEventListener("click", () => {
 nextBtn.addEventListener("click", () => {
   const currentIsUnlocked = previewMode || activeIndex < unlockedCount;
 
-  // If viewing a locked star (like Star 1 on initial load), unlock it first
   if (!currentIsUnlocked && activeIndex === unlockedCount) {
     handleStarClick(activeIndex);
     return;
