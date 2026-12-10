@@ -1,16 +1,17 @@
+
 const STORAGE_KEY = "sara_20_heart_unlocked_v2";
 
 const STARS = [
-{
-  id: 1,
-  title: "Opener",
-  lines: [
-    "Welcome, Sara, to our anniversary show,",
-    "twenty years of stories that we've come to know.",
-    "Tap each star inside the heart to trace the way",
-    "we built a life together up to this big day."
-  ]
-},
+  {
+    id: 1,
+    title: "Opener",
+    lines: [
+      "Welcome, Sara, to our anniversary show,",
+      "twenty years of stories that we've come to know.",
+      "Tap each star inside the heart to trace the way",
+      "we built a life together up to this big day."
+    ]
+  },
   {
     id: 2,
     title: "Meeting",
@@ -101,16 +102,16 @@ const STARS = [
       "any hotel, any town, pure fun waiting there."
     ]
   },
-{
-  id: 11,
-  title: "Sara's Virtues — Mind, Wit & Spotlight",
-  lines: [
-    "Sharp mind, quick wit, a spark that lights the room,",
-    "stunning and sexy, chasing away any gloom.",
-    "Twenty years in, the spotlight rightly lands on you—",
-    "even hotter now than back when we first grew."
-  ]
-},
+  {
+    id: 11,
+    title: "Sara's Virtues — Mind, Wit & Spotlight",
+    lines: [
+      "Sharp mind, quick wit, a spark that lights the room,",
+      "stunning and sexy, chasing away any gloom.",
+      "Twenty years in, the spotlight rightly lands on you—",
+      "even hotter now than back when we first grew."
+    ]
+  },
   {
     id: 12,
     title: "Narrator & The Machine",
@@ -121,16 +122,16 @@ const STARS = [
       "and next year at twenty-one, every line is on my own command."
     ]
   },
-{
-  id: 13,
-  title: "Commanding Every Room",
-  lines: [
-    "Brilliance, comedy, and effortless fun,",
-    "commanding the room wherever she chooses to run.",
-    "Every head turns when she decides to take the floor—",
-    "twenty years in, I still can't ask for more."
-  ]
-}
+  {
+    id: 13,
+    title: "Commanding Every Room",
+    lines: [
+      "Brilliance, comedy, and effortless fun,",
+      "commanding the room wherever she chooses to run.",
+      "Every head turns when she decides to take the floor—",
+      "twenty years in, I still can't ask for more."
+    ]
+  },
   {
     id: 14,
     title: "Everyday Rhythm & Honest Sparks",
@@ -161,16 +162,16 @@ const STARS = [
       "having you beside me is what makes the journey game."
     ]
   },
-{
-  id: 17,
-  title: "Hallmark vs. Original",
-  lines: [
-    "And let's be honest—Hallmark cards are \"the machine\" too,",
-    "pre-printed lines off a rack that everyone else will do.",
-    "This one's custom-made and real, even with a little help in play—",
-    "far more original for our twentieth anniversary day."
-  ]
-},
+  {
+    id: 17,
+    title: "Hallmark vs. Original",
+    lines: [
+      "And let's be honest—Hallmark cards are \"the machine\" too,",
+      "pre-printed lines off a rack that everyone else will do.",
+      "This one's custom-made and real, even with a little help in play—",
+      "far more original for our twentieth anniversary day."
+    ]
+  },
   {
     id: 18,
     title: "Twenty Years of Sara",
@@ -191,16 +192,16 @@ const STARS = [
       "a little \"rome-antic\" payoff for the best journey we know."
     ]
   },
-{
-  id: 20,
-  title: "Finale — Toast to Year 20",
-  lines: [
-    "Twenty stars lit up inside a single beating heart,",
-    "from first online friction to this brand-new start.",
-    "Happy twentieth anniversary, Sara, gorgeous and true—",
-    "still captivating me, and hotter at twenty than when we began anew."
-  ]
-}
+  {
+    id: 20,
+    title: "Finale — Toast to Year 20",
+    lines: [
+      "Twenty stars lit up inside a single beating heart,",
+      "from first online friction to this brand-new start.",
+      "Happy twentieth anniversary, Sara, radiant and true—",
+      "my favorite mind, my best laugh, and my heart's chosen view."
+    ]
+  }
 ];
 
 function getHeartPoint(index, total) {
