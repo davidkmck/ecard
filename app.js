@@ -1,4 +1,3 @@
-
 const STORAGE_KEY = "sara_20_heart_unlocked_v2";
 
 const STARS = [
@@ -173,14 +172,14 @@ const STARS = [
     ]
   },
   {
-  id: 18,
-  title: "All Mine at Twenty",
-  lines: [
-    "I love every curve of your sexy, all-natural body, top to toe,",
-    "the kind of beauty that still sets my pulse aglow.",
-    "Twenty years in, and the best part is plain to see—",
-    "every inch of that gorgeous body belongs completely to me."
-  ]
+    id: 18,
+    title: "All Mine at Twenty",
+    lines: [
+      "I love every curve of your sexy, all-natural body, top to toe,",
+      "the kind of beauty that still sets my pulse aglow.",
+      "Twenty years in, and the best part is plain to see—",
+      "every inch of that gorgeous body belongs completely to me."
+    ]
   },
   {
     id: 19,
@@ -198,8 +197,8 @@ const STARS = [
     lines: [
       "Twenty stars lit up inside a single beating heart,",
       "from first online friction to this brand-new start.",
-      "Happy twentieth anniversary, Sara, radiant and true—",
-      "my favorite mind, my best laugh, and my heart's chosen view."
+      "Happy twentieth, my Love and Beauty—here's to our twenty-year feast;",
+      "I love you wherever the journey takes us—forever, your Beast."
     ]
   }
 ];
