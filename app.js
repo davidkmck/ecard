@@ -1,16 +1,16 @@
 const STORAGE_KEY = "sara_20_heart_unlocked_v2";
 
 const STARS = [
-  {
-    id: 1,
-    title: "Opener",
-    lines: [
-      "Welcome, Sara, to your anniversary show,",
-      "twenty years of stories that we've come to know.",
-      "Tap each star inside the heart to trace the way",
-      "we built a life together up to this big day."
-    ]
-  },
+{
+  id: 1,
+  title: "Opener",
+  lines: [
+    "Welcome, Sara, to our anniversary show,",
+    "twenty years of stories that we've come to know.",
+    "Tap each star inside the heart to trace the way",
+    "we built a life together up to this big day."
+  ]
+},
   {
     id: 2,
     title: "Meeting",
@@ -101,16 +101,16 @@ const STARS = [
       "any hotel, any town, pure fun waiting there."
     ]
   },
-  {
-    id: 11,
-    title: "Sara's Virtues — Mind, Wit & Spotlight",
-    lines: [
-      "Sharp mind, quick wit, a spark that lights the room,",
-      "cutting straight through noise and chasing away gloom.",
-      "Twenty years in, the spotlight rightly lands on you—",
-      "celebrating Sara, and everything you bring to what we do."
-    ]
-  },
+{
+  id: 11,
+  title: "Sara's Virtues — Mind, Wit & Spotlight",
+  lines: [
+    "Sharp mind, quick wit, a spark that lights the room,",
+    "cutting straight through noise and chasing away gloom.",
+    "Twenty years in, the spotlight rightly lands on you—",
+    "celebrating Sara, and everything you bring to what we do."
+  ]
+},
   {
     id: 12,
     title: "Narrator & The Machine",
@@ -161,16 +161,16 @@ const STARS = [
       "having you beside me is what makes the journey game."
     ]
   },
-  {
-    id: 17,
-    title: "Hallmark vs. Original",
-    lines: [
-      "And let's be honest—Hallmark cards are \"the machine\" too,",
-      "pre-printed lines off a rack that everyone else will do.",
-      "This one's custom-made and real, even with a little help in play—",
-      "far more original for your twentieth anniversary day."
-    ]
-  },
+{
+  id: 17,
+  title: "Hallmark vs. Original",
+  lines: [
+    "And let's be honest—Hallmark cards are \"the machine\" too,",
+    "pre-printed lines off a rack that everyone else will do.",
+    "This one's custom-made and real, even with a little help in play—",
+    "far more original for our twentieth anniversary day."
+  ]
+},
   {
     id: 18,
     title: "Twenty Years of Sara",
@@ -191,16 +191,16 @@ const STARS = [
       "a little \"rome-antic\" payoff for the best journey we know."
     ]
   },
-  {
-    id: 20,
-    title: "Finale — Toast to Year 20",
-    lines: [
-      "Twenty stars lit up inside a single beating heart,",
-      "from first online friction to this brand-new start.",
-      "Happy twentieth anniversary, Sara, my love and beauty—",
-      "here's to you from your Beast, my partner, wife, and duty."
-    ]
-  }
+{
+  id: 20,
+  title: "Finale — Toast to Year 20",
+  lines: [
+    "Twenty stars lit up inside a single beating heart,",
+    "from first online friction to this brand-new start.",
+    "Happy twentieth anniversary, Sara, my love and grace—",
+    "here's to twenty years together and every place we trace."
+  ]
+}
 ];
 
 function getHeartPoint(index, total) {
