@@ -173,14 +173,14 @@ const STARS = [
     ]
   },
   {
-    id: 18,
-    title: "Twenty Years of Sara",
-    lines: [
-      "Through shifting seasons, busy years, and every change in pace,",
-      "there's still a quiet magic in the way you hold your space.",
-      "Sharp, funny, generous, and unmistakably you—",
-      "the best part of these twenty years is simply getting through."
-    ]
+  id: 18,
+  title: "All Mine at Twenty",
+  lines: [
+    "I love every curve of your sexy, all-natural body, top to toe,",
+    "the kind of beauty that still sets my pulse aglow.",
+    "Twenty years in, and the best part is plain to see—",
+    "every inch of that gorgeous body belongs completely to me."
+  ]
   },
   {
     id: 19,
