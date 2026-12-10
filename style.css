@@ -4,11 +4,11 @@
   --surface-2: #2f1b2b;
   --text: #fbf4f6;
   --muted: #cbb6c2;
-  --rose: #f4729b;
-  --rose-deep: #c94a74;
-  --rose-soft: rgba(244, 114, 155, 0.28);
-  --gold: #f3cf8b;
-  --border: rgba(243, 207, 139, 0.2);
+  --rose: #e8799d;
+  --rose-deep: #b84a70;
+  --gold: #e7c688;
+  --gold-soft: #c9a66b;
+  --border: rgba(231, 198, 136, 0.2);
 }
 
 * {
@@ -19,8 +19,8 @@ body {
   margin: 0;
   min-height: 100dvh;
   background:
-    radial-gradient(circle at 20% 0%, rgba(244, 114, 155, 0.16), transparent 45%),
-    radial-gradient(circle at 85% 15%, rgba(243, 207, 139, 0.12), transparent 40%),
+    radial-gradient(circle at 20% 0%, rgba(232, 121, 157, 0.14), transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(231, 198, 136, 0.1), transparent 40%),
     linear-gradient(180deg, #1d101a 0%, var(--bg) 70%);
   color: var(--text);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -108,7 +108,7 @@ h1 {
   background: linear-gradient(135deg, var(--rose), var(--rose-deep));
   border-color: var(--rose);
   color: #fff;
-  box-shadow: 0 4px 16px rgba(244, 114, 155, 0.25);
+  box-shadow: 0 4px 16px rgba(232, 121, 157, 0.22);
 }
 
 .btn-ghost {
@@ -154,18 +154,12 @@ h1 {
 .star-node {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: 50px;
-  height: 50px;
-  padding: 6px 0 0;
+  width: 30px;
+  height: 30px;
+  padding: 0;
   border: none;
   border-radius: 0;
-  background: var(--surface-2);
-  color: var(--muted);
-  font-weight: 700;
-  font-size: 0.76rem;
-  line-height: 1;
-  display: grid;
-  place-items: center;
+  background: rgba(203, 182, 194, 0.32);
   cursor: pointer;
   clip-path: polygon(
     50% 0%,
@@ -179,27 +173,24 @@ h1 {
     2% 35%,
     39% 35%
   );
-  filter: drop-shadow(0 0 4px rgba(243, 207, 139, 0.25));
-  transition: transform 0.16s ease, filter 0.2s ease, background 0.2s ease, color 0.2s ease;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.45));
+  transition: transform 0.2s ease, filter 0.22s ease, background 0.22s ease;
 }
 
 .star-node.unlocked {
-  background: linear-gradient(160deg, #f78fb0, var(--rose-deep));
-  color: #fff;
-  filter: drop-shadow(0 0 8px rgba(244, 114, 155, 0.55));
+  background: linear-gradient(160deg, var(--rose), var(--rose-deep));
+  filter: drop-shadow(0 0 6px rgba(232, 121, 157, 0.45));
 }
 
 .star-node.next-up {
-  background: linear-gradient(160deg, #fae2ad, #d8a34a);
-  color: #231420;
-  filter: drop-shadow(0 0 10px rgba(243, 207, 139, 0.75));
+  background: linear-gradient(160deg, var(--gold), var(--gold-soft));
+  filter: drop-shadow(0 0 7px rgba(231, 198, 136, 0.55));
 }
 
 .star-node.active {
-  transform: translate(-50%, -50%) scale(1.18);
-  background: linear-gradient(145deg, #fff1c2, var(--rose) 45%, var(--rose-deep));
-  color: #fff;
-  filter: drop-shadow(0 0 14px rgba(244, 114, 155, 0.9));
+  transform: translate(-50%, -50%) scale(1.24);
+  background: linear-gradient(150deg, #f7dfad, var(--rose));
+  filter: drop-shadow(0 0 10px rgba(231, 198, 136, 0.72));
   z-index: 3;
 }
 
@@ -235,7 +226,7 @@ h1 {
   margin: 0 0 24px;
   padding: 18px 20px;
   border-left: 3px solid var(--gold);
-  background: rgba(244, 114, 155, 0.06);
+  background: rgba(232, 121, 157, 0.05);
   border-radius: 0 14px 14px 0;
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.78;
