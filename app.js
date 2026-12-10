@@ -25,7 +25,7 @@ const STARS = [
     id: 3,
     title: "Blockbuster, Car Music & The Escape",
     lines: [
-      "Blockbuster movies, pizza in bed, and music turned up in the car,",
+      "Blockbuster videos, pizza in bed, and music turned up in the car,",
       "leading up to big life-changing choices that brought us this far.",
       "We took the hard, perilous way—your own escape out the door—",
       "choosing a path together that brought us ever after and more."
@@ -106,9 +106,9 @@ const STARS = [
   title: "Sara's Virtues — Mind, Wit & Spotlight",
   lines: [
     "Sharp mind, quick wit, a spark that lights the room,",
-    "cutting straight through noise and chasing away gloom.",
+    "stunning and sexy, chasing away any gloom.",
     "Twenty years in, the spotlight rightly lands on you—",
-    "celebrating Sara, and everything you bring to what we do."
+    "even hotter now than back when we first grew."
   ]
 },
   {
@@ -121,16 +121,16 @@ const STARS = [
       "and next year at twenty-one, every line is on my own command."
     ]
   },
-  {
-    id: 13,
-    title: "Sara's Warmth & Steadiness",
-    lines: [
-      "Steady warmth, open heart, a grounded kind of grace,",
-      "you bring real light and calm into every shared space.",
-      "Even when days get heavy or schedules start to strain,",
-      "your kindness and good sense keep everything humane."
-    ]
-  },
+{
+  id: 13,
+  title: "Commanding Every Room",
+  lines: [
+    "Brilliance, comedy, and effortless fun,",
+    "commanding the room wherever she chooses to run.",
+    "Every head turns when she decides to take the floor—",
+    "twenty years in, I still can't ask for more."
+  ]
+}
   {
     id: 14,
     title: "Everyday Rhythm & Honest Sparks",
@@ -197,8 +197,8 @@ const STARS = [
   lines: [
     "Twenty stars lit up inside a single beating heart,",
     "from first online friction to this brand-new start.",
-    "Happy twentieth anniversary, Sara, my love and grace—",
-    "here's to twenty years together and every place we trace."
+    "Happy twentieth anniversary, Sara, gorgeous and true—",
+    "still captivating me, and hotter at twenty than when we began anew."
   ]
 }
 ];
